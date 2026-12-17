@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "maurijobs-",
+    "slug": "snack-7540f345-9f59-433c-a11a-7e1a8244314b",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "description": "A mobile job platform helping young Mauritanians find their first job, internships and training opportunities."
+  }
+}
